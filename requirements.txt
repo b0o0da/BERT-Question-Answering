@@ -1,0 +1,4 @@
+streamlit>=1.40
+tensorflow==2.20.0
+tf-keras==2.20.1
+transformers==4.57.6
